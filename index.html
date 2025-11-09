@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anish Kumar Chitturi — Portfolio</title>
+    <meta name="description" content="Portfolio of Anish Kumar Chitturi — 2nd year B.Tech CSE student at IIT Indore" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="site">
+        <header>
+            <div class="brand">
+                <div class="avatar">
+                    <img src=anish_image.jpeg alt="Anish Kumar Chitturi">
+                </div>
+
+                <div>
+                    <h1>Anish Kumar Chitturi</h1>
+                    <div class="sub">2nd year B.Tech · CSE · IIT Indore</div>
+                </div>
+            </div>
+            <nav>
+                <a class="nav-link" href="#projects">Projects</a>
+                <a class="nav-link" href="#skills">Skills</a>
+                <a class="nav-link" href="#achievements">Achievements</a>
+                <a class="nav-link" href="#contact">Contact</a>
+                <a class="nav-link" id="themeToggle" href="#">Toggle Theme</a>
+            </nav>
+        </header>
+
+        <main class="fade-in">
+            <div class="grid">
+                <div>
+                    <section class="hero card">
+                        <h2>Hi, I’m Anish </h2>
+                        <p>I’m a 2nd year B.Tech Computer Science student at IIT Indore. I build web apps and explore
+                            machine learning and databases. I'm driven by clean code and solving real problems.</p>
+
+                        <div class="actions">
+                            <a class="btn" href="#projects">See Projects</a>
+                            <a class="ghost" href="https://github.com/AnishKumarChitturi1272" target="_blank"
+                                rel="noopener">View GitHub</a>
+                            <a class="ghost" href="mailto:chitturi.ak.1512@gmail.com">Email me</a>
+                        </div>
+
+                        <div class="section" id="projects">
+                            <h3>Projects</h3>
+                            <div class="projects">
+                                <article class="card">
+                                    <h4>AI vs Real</h4>
+                                    <div class="small">A machine learning induced project for classification /
+                                        comparison tasks.</div>
+                                    <div class="tech">Tech: Python, ML • <a
+                                            href="https://github.com/AnishKumarChitturi1272/Induction-Task-ML"
+                                            target="_blank" rel="noopener">GitHub</a></div>
+                                </article>
+
+                                <article class="card">
+                                    <h4>Hobby Predictor</h4>
+                                    <div class="small">Predicts a user’s hobby from inputs using ML techniques.</div>
+                                    <div class="tech">Tech: Python, Data Processing • <a
+                                            href="https://github.com/AnishKumarChitturi1272/Hobby_Predictor_Anish"
+                                            target="_blank" rel="noopener">GitHub</a></div>
+                                </article>
+
+                                <article class="card">
+                                    <h4>Smart City (DBMS)</h4>
+                                    <div class="small">A collaborative DBMS project for smart-city data models and
+                                        queries.</div>
+                                    <div class="tech">Tech: MySQL, DB Design • <a
+                                            href="https://github.com/SmartCity-DBMS-Project/smart-city" target="_blank"
+                                            rel="noopener">GitHub</a></div>
+                                </article>
+
+                                <article class="card">
+                                    <h4>Google Frontend Clone</h4>
+                                    <div class="small">A pixel-perfect frontend clone to practice HTML/CSS/JS.</div>
+                                    <div class="tech">Tech: HTML, CSS, JavaScript • <a
+                                            href="https://github.com/AnishKumarChitturi1272/Google-Clone"
+                                            target="_blank" rel="noopener">GitHub</a></div>
+                                </article>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="section card">
+                        <h3>Projects — open a demo</h3>
+                        <p class="small">Click a project to open a quick details modal (demo interaction).</p>
+                        <div class="project-buttons">
+                            <button class="pill"
+                                onclick="openModal('AI vs Real','https://github.com/AnishKumarChitturi1272/Induction-Task-ML')">AI
+                                vs Real</button>
+                            <button class="pill"
+                                onclick="openModal('Hobby Predictor','https://github.com/AnishKumarChitturi1272/Hobby_Predictor_Anish')">Hobby
+                                Predictor</button>
+                            <button class="pill"
+                                onclick="openModal('Smart City DBMS','https://github.com/SmartCity-DBMS-Project/smart-city')">Smart
+                                City</button>
+                            <button class="pill"
+                                onclick="openModal('Google Clone','https://github.com/AnishKumarChitturi1272/Google-Clone')">Google
+                                Clone</button>
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="side">
+                    <div>
+                        <h3 id="skills">Skills</h3>
+                        <div class="skills">
+                            <span class="pill">C</span>
+                            <span class="pill">C++</span>
+                            <span class="pill">Python</span>
+                            <span class="pill">HTML</span>
+                            <span class="pill">CSS</span>
+                            <span class="pill">JavaScript</span>
+                            <span class="pill">Node.js</span>
+                            <span class="pill">Express.js</span>
+                            <span class="pill">MySQL</span>
+                            <span class="pill">Git</span>
+                            <span class="pill">DS & Algorithms</span>
+                            <span class="pill">OOPs</span>
+                        </div>
+
+                        <div class="achievements section" id="achievements">
+                            <h3>Achievements</h3>
+                            <ul>
+                                <li>JEE Mains Rank: AIR 612</li>
+                                <li>JEE Advanced Rank: AIR 1272</li>
+                                <li>Grand Integrator 2025 — IIT Indore</li>
+                                <li>Solved 100 combined problems on Codeforces & LeetCode</li>
+                            </ul>
+                        </div>
+
+                        <div class="contact" id="contact">
+                            <h3>Contact</h3>
+                            <p>Email: <a href="mailto:chitturi.ak.1512@gmail.com">chitturi.ak.1512@gmail.com</a></p>
+                            <p>Phone: <a href="tel:+917816042340">+91 78160 42340</a></p>
+                            <p>GitHub: <a href="https://github.com/AnishKumarChitturi1272" target="_blank"
+                                    rel="noopener">github.com/AnishKumarChitturi1272</a></p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+
+            <footer>
+                Built with HTML · CSS · JavaScript — Designed for clarity. • <span id="year"></span>
+            </footer>
+        </main>
+
+        <div id="modal" class="modal" role="dialog" aria-hidden="true">
+            <div class="panel">
+                <div class="modal-header">
+                    <h3 id="modalTitle">Project</h3>
+                    <button class="close" onclick="closeModal()">✕</button>
+                </div>
+                <p id="modalBody">Open the project repository or demo in a new tab.</p>
+                <a id="modalLink" class="btn" href="#" target="_blank" rel="noopener">Open Repository</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
